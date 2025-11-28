@@ -1,4 +1,6 @@
-🗺️ Mapa de Carreira de Thaís de Souza Este repositório serve como um Mapa de Carreira interativo e evolutivo, detalhando minha jornada profissional, minhas competências atuais (Hard/Soft Skills) e os objetivos de curto, médio e longo prazo que estou perseguindo.
+🗺️ Mapa de Carreira de Thaís de Souza 
+
+Este repositório serve como um Mapa de Carreira interativo e evolutivo, detalhando minha jornada profissional, minhas competências atuais (Hard/Soft Skills) e os objetivos de curto, médio e longo prazo que estou perseguindo.
 
 É uma ferramenta de autoconhecimento, accountability e transparência, que convido você a explorar!
 
